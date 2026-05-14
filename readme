@@ -1,0 +1,37 @@
+## Regression
+
+* Linear Regression
+* KNN (if KNN Regressor)
+* SVM (if SVR)
+* Decision Tree Regressor
+* Random Forest Regressor
+* Boosting Regressor
+
+## Classification
+
+* Decision Tree
+* KNN (KNN Classifier)
+* SVM (SVC)
+* Random Forest
+* Boosting
+* LDA
+
+## Clustering
+
+* K Means
+* EM
+
+## Dimensionality Reduction
+
+* PCA
+* SVD
+* LDA
+
+## In Both Buckets
+
+* KNN → Classification + Regression
+* SVM → Classification + Regression
+* Decision Tree → Classification + Regression
+* Random Forest → Classification + Regression
+* Boosting → Classification + Regression
+* LDA → Classification + Dimensionality Reduction
